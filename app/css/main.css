@@ -1,0 +1,67 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --azul-ve: #003893;
+  --rojo-ve: #cf142b;
+  --amarillo-ve: #cf8a00;
+  --alerta: #f59e0b;
+  --exito: #059669;
+  --fondo: #f8f9ff;
+  --texto: #1a1a2e;
+}
+
+* {
+  font-family: "Inter", system-ui, sans-serif;
+}
+
+h1,
+h2,
+h3,
+.display {
+  font-family: "Sora", "Inter", sans-serif;
+}
+
+body {
+  background-color: var(--fondo);
+  color: var(--texto);
+}
+
+/* Scrollbar suave */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Animaciones de entrada */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.fade-in-up {
+  animation: fadeInUp 0.4s ease forwards;
+}
+
+/* Paso activo */
+.paso-activo {
+  background: var(--azul-ve);
+  color: white;
+  transform: scale(1.05);
+}
+
+/* Input focus ring Venezuela */
+.input-ve:focus {
+  outline: none;
+  ring: 2px solid var(--azul-ve);
+  border-color: var(--azul-ve);
+}
+.text-ve-rojo {
+  color: var(--rojo-ve);
+}
